@@ -1,0 +1,787 @@
+{
+  "news": [
+    {
+      "title": "Interesting",
+      "feeds": [
+        {
+          "id": "news-upworthy",
+          "title": "Upworthy",
+          "icon": "sprite-upworthy",
+          "site": "http://www.upworthy.com/",
+          "urls": [
+            "https://www.upworthy.com/feeds/feed.rss"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-interestingsubreddits",
+          "title": "InterestingSubReddits",
+          "icon": "sprite-reddit",
+          "site": "http://www.reddit.com/r/foodforthought+truereddit+science+depthhub+askhistorians+askscience+space+bookquotes+quotes+quotesporn+documentaries+environment+explainlikeimfive+freethought+philosophy+fuckingphilosophy+futurology+zenhabits+goldredditsays+insightfulquestions+iwanttolearn+moderatepolitics+psychology+neuropsychology+politicaldiscussion+skeptic+teachphilosophy+todayiresearched+truefilm+truegaming+watchingcongress+wikipedia",
+          "urls": [
+            "https://www.reddit.com/r/foodforthought+truereddit+science+depthhub+askhistorians+askscience+space+bookquotes+quotes+quotesporn+documentaries+environment+explainlikeimfive+freethought+philosophy+fuckingphilosophy+futurology+zenhabits+goldredditsays+insightfulquestions+iwanttolearn+moderatepolitics+psychology+neuropsychology+politicaldiscussion+skeptic+teachphilosophy+todayiresearched+truefilm+truegaming+watchingcongress+wikipedia/.rss"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-todayifoundout",
+          "title": "TodayIFoundOut",
+          "icon": "sprite-tifo",
+          "site": "http://www.todayifoundout.com/",
+          "urls": [
+            "http://feeds.feedburner.com/TodayIFoundOut"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-reddit",
+          "title": "Reddit",
+          "icon": "sprite-reddit",
+          "site": "http://www.reddit.com",
+          "urls": [
+            "https://www.reddit.com/.rss"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-dailydot",
+          "title": "DailyDot",
+          "icon": "sprite-dailydot",
+          "site": "http://www.dailydot.com/",
+          "urls": [
+            "https://www.dailydot.com/feed/"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-wikipedia-onthisday",
+          "title": "Wikipedia-OnThisDay",
+          "icon": "sprite-wikipedia",
+          "site": "http://en.wikipedia.org/wiki/On_This_Day",
+          "urls": [
+            "https://en.wikipedia.org/w/api.php?action=featuredfeed&feed=onthisday&feedformat=atom"
+          ],
+          "limit": 30,
+          "newest_first": true
+        },
+        {
+          "id": "news-metafilter",
+          "title": "MetaFilter",
+          "icon": "sprite-metafilter",
+          "site": "http://www.metafilter.com",
+          "urls": [
+            "http://feeds.feedburner.com/Metafilter"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-brain-pickings",
+          "title": "Brain Pickings",
+          "icon": "sprite-brainpickings",
+          "site": "http://www.brainpickings.org/",
+          "urls": [
+            "http://feeds.feedburner.com/brainpickings/rss?format=xml"
+          ],
+          "limit": 30
+        }
+      ]
+    },
+    {
+      "title": "NerdNews/Programming",
+      "feeds": [
+        {
+          "id": "news-ycombinator-hackernews",
+          "title": "YCombinator-HackerNews",
+          "icon": "sprite-ycombinator",
+          "site": "http://news.ycombinator.com/",
+          "urls": [
+            "http://feeds.feedburner.com/ycombinator/xRMk"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-slashdot",
+          "title": "slashdot",
+          "icon": "sprite-slashdot",
+          "site": "http://slashdot.org/",
+          "urls": [
+            "http://rss.slashdot.org/Slashdot/slashdot"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-thehackernews",
+          "title": "TheHackerNews",
+          "icon": "sprite-thehackernews",
+          "site": "http://thehackernews.com/",
+          "urls": [
+            "http://thehackernews.com/feeds/posts/default?alt=rss"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-reddit-2",
+          "title": "reddit",
+          "icon": "sprite-reddit",
+          "site": "http://www.reddit.com/r/programming+java+javascript+ruby+rails+html5+webdev+browsers",
+          "urls": [
+            "https://www.reddit.com/r/programming+java+javascript+node+html5+webdev+browsers/.rss"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-teamtreehouse-blog",
+          "title": "TeamTreehouse Blog",
+          "icon": "sprite-teamtreehouse",
+          "site": "http://blog.teamtreehouse.com/",
+          "urls": [
+            "http://feeds.feedburner.com/teamtreehouse"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-thechangelog",
+          "title": "TheChangeLog",
+          "icon": "sprite-default",
+          "site": "http://thechangelog.com/",
+          "urls": [
+            "https://changelog.com/feed"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-iprogrammer",
+          "title": "IProgrammer",
+          "icon": "sprite-iprogrammer",
+          "site": "http://www.i-programmer.info/",
+          "urls": [
+            "http://www.i-programmer.info/index.php?option=com_ninjarsssyndicator&feed_id=3&format=raw"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-sitepoint",
+          "title": "sitepoint",
+          "icon": "sprite-sitepoint",
+          "site": "http://www.sitepoint.com/",
+          "urls": [
+            "https://www.sitepoint.com/sitepoint.rss"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-dzone",
+          "title": "DZone",
+          "icon": "sprite-dzone",
+          "site": "http://www.dzone.com/links/index.html",
+          "urls": [
+            "https://feeds.dzone.com/home"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-javacodegeeks",
+          "title": "JavaCodeGeeks",
+          "icon": "sprite-javacodegeeks",
+          "site": "http://www.javacodegeeks.com/",
+          "urls": [
+            "http://feeds.feedburner.com/JavaCodeGeeks"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-pcworld-howto",
+          "title": "PCWorld-Howto",
+          "icon": "sprite-pcworld",
+          "site": "http://www.pcworld.com/howto/",
+          "urls": [
+            "https://www.pcworld.com/feed"
+          ],
+          "limit": 30
+        }
+      ]
+    },
+    {
+      "title": "WebDesign",
+      "feeds": [
+        {
+          "id": "news-smashingmagazine",
+          "title": "smashingmagazine",
+          "icon": "sprite-smashingmagazine",
+          "site": "http://www.smashingmagazine.com",
+          "urls": [
+            "http://www.smashingmagazine.com/feed"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-djdesignerlab",
+          "title": "DJDesignerLab",
+          "icon": "sprite-djdesignerlab",
+          "site": "http://djdesignerlab.com/",
+          "urls": [
+            "http://djdesignerlab.com/feed/"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-webdesignerdepot",
+          "title": "webdesignerdepot",
+          "icon": "sprite-webdesignerdepot",
+          "site": "http://www.webdesignerdepot.com/",
+          "urls": [
+            "http://feeds2.feedburner.com/webdesignerdepot?format=xml"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-webmonkey",
+          "title": "WebMonkey",
+          "icon": "sprite-webmonkey",
+          "site": "http://www.webmonkey.com/",
+          "urls": [
+            "http://www.webmonkey.com/feed/"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-onextrapixel",
+          "title": "onextrapixel",
+          "icon": "sprite-onextrapixel",
+          "site": "http://www.onextrapixel.com/",
+          "urls": [
+            "http://feeds.feedburner.com/onextrapixel?format=xml"
+          ],
+          "limit": 30
+        }
+      ]
+    },
+    {
+      "title": "Tech/Gadgets",
+      "feeds": [
+        {
+          "id": "news-engadget",
+          "title": "engadget",
+          "icon": "sprite-engadget",
+          "site": "http://www.engadget.com/",
+          "urls": [
+            "http://www.engadget.com/rss.xml"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-gizmodo",
+          "title": "gizmodo",
+          "icon": "sprite-gizmodo",
+          "site": "http://gizmodo.com/",
+          "urls": [
+            "https://gizmodo.com/feed"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-techcrunch-gadgets",
+          "title": "Techcrunch Gadgets",
+          "icon": "sprite-techcrunch",
+          "site": "http://techcrunch.com/gadgets/",
+          "urls": [
+            "https://techcrunch.com/feed/"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-ubergizmo",
+          "title": "Ubergizmo",
+          "icon": "sprite-ubergizmo",
+          "site": "http://www.ubergizmo.com/",
+          "urls": [
+            "http://feeds.feedburner.com/ubergizmo"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-slashgear",
+          "title": "slashgear",
+          "icon": "sprite-slashgear",
+          "site": "http://www.slashgear.com/",
+          "urls": [
+            "https://www.slashgear.com/feed/"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-techeblog",
+          "title": "techeblog",
+          "icon": "sprite-techeblog",
+          "site": "http://www.techeblog.com/",
+          "urls": [
+            "https://www.techeblog.com/feed/"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-yankodesign",
+          "title": "yankodesign",
+          "icon": "sprite-yankodesign",
+          "site": "http://www.yankodesign.com/",
+          "urls": [
+            "http://feeds.feedburner.com/yankodesign"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-9to5mac",
+          "title": "9to5mac",
+          "icon": "sprite-9to5mac",
+          "site": "http://9to5mac.com/",
+          "urls": [
+            "http://feeds.feedburner.com/9to5Mac-MacAllDay"
+          ],
+          "limit": 30
+        }
+      ]
+    },
+    {
+      "title": "Personal Productivity",
+      "feeds": [
+        {
+          "id": "news-lifehacker",
+          "title": "lifehacker",
+          "icon": "sprite-lifehacker",
+          "site": "http://www.lifehacker.com/",
+          "urls": [
+            "https://lifehacker.com/rss"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-makeuseof",
+          "title": "makeuseof",
+          "icon": "sprite-makeuseof",
+          "site": "http://www.makeuseof.com/",
+          "urls": [
+            "http://feeds.feedburner.com/makeuseof"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-lifehack",
+          "title": "lifehack",
+          "icon": "sprite-lifehack",
+          "site": "http://www.lifehack.org/",
+          "urls": [
+            "http://feeds.lifehack.org/Lifehack"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-digitalinspiration",
+          "title": "DigitalInspiration",
+          "icon": "sprite-digitalinspiration",
+          "site": "http://www.labnol.org/",
+          "urls": [
+            "https://www.labnol.org/rss.xml"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-dumblittleman",
+          "title": "dumblittleman",
+          "icon": "sprite-dumblittleman",
+          "site": "http://www.dumblittleman.com/",
+          "urls": [
+            "http://feeds.feedburner.com/dumblittleman"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-the-positivity-blog",
+          "title": "The Positivity Blog",
+          "icon": "sprite-positivityblog",
+          "site": "http://www.positivityblog.com/",
+          "urls": [
+            "http://feeds.feedburner.com/ThePositivityblog-PutSomePersonalDevelopmentAndPositivityIntoYourLife"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-zenhabits",
+          "title": "ZenHabits",
+          "icon": "sprite-default",
+          "site": "http://zenhabits.net/",
+          "urls": [
+            "http://feeds.feedburner.com/zenhabits"
+          ],
+          "limit": 30
+        }
+      ]
+    },
+    {
+      "title": "WorldNews",
+      "feeds": [
+        {
+          "id": "news-google",
+          "title": "Google",
+          "icon": "sprite-google",
+          "site": "http://www.google.com",
+          "urls": [
+            "http://news.google.com/news?ned=us&topic=w&output=rss"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-yahoo",
+          "title": "Yahoo",
+          "icon": "sprite-yahoo",
+          "site": "http://www.yahoo.com",
+          "urls": [
+            "https://news.yahoo.com/rss/"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-the-newyork-times",
+          "title": "The NewYork Times",
+          "icon": "sprite-nytimes",
+          "site": "http://www.nytimes.com/",
+          "urls": [
+            "http://www.nytimes.com/services/xml/rss/nyt/GlobalHome.xml"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-therealnews",
+          "title": "TheRealNews",
+          "icon": "sprite-therealnews",
+          "site": "http://therealnews.com/",
+          "urls": [
+            "https://therealnews.com/feed"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-aljazeera",
+          "title": "Aljazeera",
+          "icon": "sprite-aljazeera",
+          "site": "http://www.aljazeera.com/",
+          "urls": [
+            "http://www.aljazeera.com/Services/Rss/?PostingId=2007731105943979989"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-alternet",
+          "title": "Alternet",
+          "icon": "sprite-alternet",
+          "site": "http://www.alternet.org/",
+          "urls": [
+            "https://www.alternet.org/feeds/feed.rss"
+          ],
+          "limit": 30
+        }
+      ]
+    },
+    {
+      "title": "Science/Space",
+      "feeds": [
+        {
+          "id": "news-scientificamerican-global",
+          "title": "ScientificAmerican-Global",
+          "icon": "sprite-scientificamerican",
+          "site": "http://www.scientificamerican.com/",
+          "urls": [
+            "http://rss.sciam.com/ScientificAmerican-Global"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-wiredscience",
+          "title": "WiredScience",
+          "icon": "sprite-wiredscience",
+          "site": "http://www.wired.com/wiredscience/",
+          "urls": [
+            "https://www.wired.com/feed/category/science/latest/rss"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-universetoday",
+          "title": "UniverseToday",
+          "icon": "sprite-universetoday",
+          "site": "http://www.universetoday.com/",
+          "urls": [
+            "http://feeds.feedburner.com/universetoday/pYdq"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-badastronomy",
+          "title": "BadAstronomy",
+          "icon": "sprite-badastronomy",
+          "site": "http://www.slate.com/blogs/bad_astronomy.html",
+          "urls": [
+            "http://www.slate.com/blogs/bad_astronomy.fulltext.all.10.rss"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-nextbigfuture",
+          "title": "NextBigFuture",
+          "icon": "sprite-nextbigfuture",
+          "site": "http://nextbigfuture.com/",
+          "urls": [
+            "http://feeds.feedburner.com/blogspot/advancednano"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-space",
+          "title": "Space",
+          "icon": "sprite-space",
+          "site": "http://www.space.com/",
+          "urls": [
+            "http://www.space.com/home/feed/site.xml"
+          ],
+          "limit": 30
+        }
+      ]
+    },
+    {
+      "title": "DIY",
+      "feeds": [
+        {
+          "id": "news-makezine",
+          "title": "Makezine",
+          "icon": "sprite-makezine",
+          "site": "http://blog.makezine.com/",
+          "urls": [
+            "http://feeds.feedburner.com/makezineonline"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-hackaday",
+          "title": "Hackaday",
+          "icon": "sprite-hackaday",
+          "site": "http://hackaday.com/",
+          "urls": [
+            "http://feeds2.feedburner.com/hackaday/LgoM"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-wonderhowto",
+          "title": "wonderhowto",
+          "icon": "sprite-wonderhowto",
+          "site": "http://www.wonderhowto.com/",
+          "urls": [
+            "http://www.wonderhowto.com/rss.xml"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-ikeahackers",
+          "title": "ikeahackers",
+          "icon": "sprite-ikeahacker",
+          "site": "http://www.ikeahackers.net/",
+          "urls": [
+            "http://feeds.feedburner.com/Ikeahacker"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-howtogeek",
+          "title": "howtogeek",
+          "icon": "sprite-howtogeek",
+          "site": "http://www.howtogeek.com/",
+          "urls": [
+            "http://feeds.howtogeek.com/HowToGeek"
+          ],
+          "limit": 30
+        }
+      ]
+    },
+    {
+      "title": "Travel",
+      "feeds": [
+        {
+          "id": "news-nytimes-travel",
+          "title": "NYTimes-Travel",
+          "icon": "sprite-nytimes",
+          "site": "http://www.nytimes.com/pages/travel/index.html",
+          "urls": [
+            "http://rss.nytimes.com/services/xml/rss/nyt/Travel.xml"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-petergreenberg",
+          "title": "petergreenberg",
+          "icon": "sprite-default",
+          "site": "http://www.petergreenberg.com/",
+          "urls": [
+            "http://www.petergreenberg.com/feed"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-huffingtonpost-travelblogs",
+          "title": "HuffingtonPost-TravelBlogs",
+          "icon": "sprite-huffingtonpost",
+          "site": "http://www.huffingtonpost.com/news/travel-blogs",
+          "urls": [
+            "https://www.huffpost.com/section/travel/feed"
+          ],
+          "limit": 30
+        }
+      ]
+    },
+    {
+      "title": "Deals In USA",
+      "feeds": [
+        {
+          "id": "news-slickdeals",
+          "title": "slickdeals",
+          "icon": "sprite-slickdeals",
+          "site": "http://slickdeals.net/",
+          "urls": [
+            "http://feeds.feedburner.com/SlickdealsnetFP"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-dealslist",
+          "title": "DealsList",
+          "icon": "sprite-dealslist",
+          "site": "http://www.dealslist.com/",
+          "urls": [
+            "http://www.dealslist.com/rss.xml"
+          ],
+          "limit": 30
+        },
+        {
+          "id": "news-dealnews",
+          "title": "DealNews",
+          "icon": "sprite-dealnews",
+          "site": "http://dealnews.com/",
+          "urls": [
+            "http://s1.dlnws.com/dealnews/rss/todays-edition.xml"
+          ],
+          "limit": 30
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "id": "image-redditimgurearthporn",
+      "title": "RedditImgurEarthPorn",
+      "site": "http://www.imgur.com/r/earthporn/",
+      "urls": [
+        "https://www.reddit.com/r/earthporn/.rss"
+      ],
+      "limit": 25
+    },
+    {
+      "id": "image-pictureoftheday",
+      "title": "PictureOfTheDay",
+      "site": "javascript:podToggle()",
+      "urls": [
+        "https://commons.wikimedia.org/w/api.php?action=featuredfeed&feed=potd&feedformat=atom"
+      ],
+      "limit": 25,
+      "newest_first": true
+    },
+    {
+      "id": "image-reddit-historyporn",
+      "title": "Reddit HistoryPorn",
+      "site": "https://www.reddit.com/r/HistoryPorn",
+      "urls": [
+        "https://www.reddit.com/r/HistoryPorn/.rss"
+      ],
+      "limit": 25
+    },
+    {
+      "id": "image-redditimguritookapicture",
+      "title": "RedditImgurItookapicture",
+      "site": "http://www.imgur.com/r/itookapicture/",
+      "urls": [
+        "https://www.reddit.com/r/itookapicture/.rss"
+      ],
+      "limit": 25
+    },
+    {
+      "id": "image-redditimgurspace",
+      "title": "RedditImgurSpace",
+      "site": "https://www.reddit.com/r/space",
+      "urls": [
+        "https://www.reddit.com/r/space/.rss"
+      ],
+      "limit": 25
+    },
+    {
+      "id": "image-redditimgurpics",
+      "title": "RedditImgurPics",
+      "site": "http://www.imgur.com/r/pics/",
+      "urls": [
+        "https://www.reddit.com/r/pics/.rss"
+      ],
+      "limit": 25
+    },
+    {
+      "id": "image-redditmeme",
+      "title": "RedditMeme",
+      "site": "http://www.imgur.com/r/meme/",
+      "urls": [
+        "https://www.reddit.com/r/meme/.rss"
+      ],
+      "limit": 25
+    }
+  ],
+  "videos": [
+    {
+      "id": "video-vimeostaffpicks",
+      "title": "VimeoStaffPicks",
+      "site": "http://vimeo.com/channels/staffpicks",
+      "urls": [
+        "https://vimeo.com/channels/staffpicks/videos/rss"
+      ],
+      "limit": 22
+    },
+    {
+      "id": "video-youtubesmarts",
+      "title": "YoutubeSmarts",
+      "site": "http://www.youtube.com",
+      "urls": [
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCZYTClx2T1of7BRZ86-8fow",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCRFIPG2u1DxKLNuE3y2SjHA",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCvBqzzvUBLCs8Y7Axb-jZew",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCsooa4yRKGN_zEE8iknghZA",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UC64UiPJwM_e9AqAd7RiD7JA",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCGaVdbSav8xWuFWTadK6loA",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCH4BNI0-FOK2dMXoFtViWHw",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCeiYXex_fwgYDonaTcSIk6w",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCoxcjq-8xIDTYp3uz647V5A"
+      ],
+      "limit": 22
+    },
+    {
+      "id": "video-reddit-video",
+      "title": "Reddit Video",
+      "site": "https://www.reddit.com/r/videos/",
+      "urls": [
+        "https://www.reddit.com/r/videos/.rss"
+      ],
+      "limit": 22
+    },
+    {
+      "id": "video-shortoftheweek",
+      "title": "ShortOfTheWeek",
+      "site": "http://www.shortoftheweek.com",
+      "urls": [
+        "https://www.shortoftheweek.com/feed/"
+      ],
+      "limit": 22
+    }
+  ]
+}

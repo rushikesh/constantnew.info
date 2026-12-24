@@ -1,0 +1,65 @@
+name: Update feeds and publish
+
+on:
+  schedule:
+    - cron: "17 * * * *" # hourly, away from the busy start of the hour
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write # save feed data, keep-alive commit
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      GIT_AUTHOR_NAME: github-actions[bot]
+      GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+      GIT_COMMITTER_NAME: github-actions[bot]
+      GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Restore last good feed data
+        run: scripts/data_branch.sh restore
+      - name: Fetch feeds
+        run: python scripts/fetch_feeds.py
+      - name: Save feed data
+        run: scripts/data_branch.sh save
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5
+
+      # GitHub turns off schedules in public repos after 60 days without activity.
+      - name: Keep the schedule alive
+        if: github.event_name == 'schedule'
+        run: |
+          age=$(( ($(date +%s) - $(git log -1 --format=%ct)) / 86400 ))
+          if [ "$age" -ge 40 ]; then
+            git commit --allow-empty -m "Keep scheduled feed updates enabled"
+            git push
+          fi
+
+      # Runs last, so the site is published even when this fails and GitHub emails you.
+      - name: Check feed health
+        run: python scripts/check_health.py

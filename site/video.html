@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<title>Video feed for youtube,vimeo,reddit,shortoftheweek</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="apple-mobile-web-app-capable" content="yes" />
+	<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+	<link rel="apple-touch-icon" href="img/favicon.png" />
+	<link rel="apple-touch-startup-image" href="img/favicon.png">
+	<link rel="shortcut icon" href="img/favicon.png">
+	<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css" />
+	<script type="text/javascript" src="js/jquery-1.8.3.min.js"></script>
+	<script type="text/javascript" src="js/jquery.nicescroll.min.js"></script>
+	<script type="text/javascript" src="js/gallery.js"></script>
+	<script type="text/javascript" src="js/bootstrap.min.js"></script>
+		<style>
+		body {
+			padding-top: 50px; /* 60px to make the container go all the way to the bottom of the topbar */
+			background-color: black; /*#13151D;*/
+			width:95%;
+			margin: 0 auto;
+		}
+		.thumbnails img{
+			height:70px;
+			width: 105px;
+		}
+		.imgtitle{
+			font-family:serif;
+			font-size:15px;
+			color:grey;
+			display:block;
+			text-decoration: underline;
+			
+		}
+		
+	</style>
+	<link rel="stylesheet" href="css/bootstrap-responsive.css" type="text/css" />
+</head>
+<body>
+    <div class="navbar navbar-inverse navbar-fixed-top">
+      <div class="navbar-inner">
+        <div class="container">
+          <a class="btn btn-navbar" data-toggle="collapse" data-target=".nav-collapse">
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </a>
+          <a class="brand" href="index.html"><span style="color:#D1BA00">ConstantNewInfo</span></a>
+          <div class="nav-collapse collapse">
+            <ul class="nav">
+              <li><a href="index.html">News</a></li>
+              <li><a href="image.html">Image</a></li>
+              <li class="active"><a href="video.html">Video</a></li>
+              <li><a href="about.html">About</a></li>
+            </ul>
+          </div><!--/.nav-collapse --> 
+        </div>
+      </div>
+    </div>
+<div id="cstmcontainer" data-page="videos" class="container-fluid">
+</div>
+</body>
+</html>

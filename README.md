@@ -1,7 +1,7 @@
 # constantnew.info
 
 A news, image and video feed aggregator. It is a static site on GitHub Pages; a GitHub Action
-refreshes the feeds every hour. There is no server.
+refreshes the feeds about once an hour (GitHub may delay or skip runs). There is no server.
 
 - `site/` is what gets published. `site/feeds.json` is the list of feeds.
 - `scripts/fetch_feeds.py` writes each feed to `site/data/<id>.json`. If a feed fails, its last good copy stays.
